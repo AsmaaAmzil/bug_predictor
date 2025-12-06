@@ -1,0 +1,52 @@
+# Bug Predictor - Requirements
+
+# Core ML & Data Science
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Deep Learning (optional, for advanced models)
+# tensorflow>=2.13.0
+# torch>=2.0.0
+
+# Explainability (XAI)
+shap>=0.42.0
+# lime>=0.2.0.1
+
+# Web Framework
+flask>=2.3.0
+flask-cors>=4.0.0
+# FastAPI alternative
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
+
+# Database
+# For SQLite, no package needed (built-in Python)
+# For PostgreSQL (optional):
+# psycopg2-binary>=2.9.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Code Analysis (for feature extraction from source code)
+radon>=6.0.0  # Complexity metrics
+pycodestyle>=2.11.0  # Style checker
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Git Integration
+GitPython>=3.1.0
+
+# Development
+black>=23.0.0  # Code formatter
+flake8>=6.0.0  # Linter
+ipython>=8.14.0  # Interactive shell
+jupyter>=1.0.0  # Notebooks for EDA
